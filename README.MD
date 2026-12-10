@@ -36,7 +36,7 @@ HMC-Optimizations currently supports the following Minecraft versions and modloa
 
 | Version        | Forge | Fabric | NeoForge |
 |----------------|-------|--------|----------|
-| 26.1 - 26.3    | ✅     | ✅      | ✅        |
+| 26.1 - 26.4    | ✅     | ✅      | ✅        |
 | 1.21 - 1.21.11 | ✅     | ✅      | ✅        |
 | 1.20.6         | ✅     | ✅      | ✅        |
 | 1.19.4         | ✅     | ✅      | —        |
